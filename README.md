@@ -4,38 +4,28 @@
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/t6075375-spec/phone-dies-one-percent/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/t6075375-spec/phone-dies-one-percent/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 
-My entry for the make.fun bounty
-`u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29`.
-Bounty page: https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29
-The bounty pays $2 (8 places, 1st $0.64), entry is free,
-and it closes on 13 Dec 2026 05:05 WIB.
-
-## What the program does
-
-`main.ts` runs on Node 22 — just run `node main.ts`.
-It writes one single line to `/output/entry.txt`,
-or to `$MAKEFUN_OUTPUT_DIR/entry.txt` when the grader
-sets that variable. The line has 132 characters,
-inside the gate (1–140 characters of UTF-8 text,
-not only white space), and the program validates
-its own output before writing it.
+Entry for the make.fun bounty
+https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29
+— $2 across eight places, free to enter,
+closing 13 Dec 2026 at 05:05 WIB.
 
 ## The line
 
 > At 1% my phone becomes honest: it shows me the charger across the room, my 2% courage, and exactly which text I'll never finish typ—
 
-## Why this line
+132 of 140 allowed characters. The line dies mid-word,
+performing the exact moment it describes. Before that,
+two lived-in details: the charger across the room,
+and courage measured in the same percent as the battery.
 
-The joke performs itself: the line dies mid-word, exactly like the text it describes. The charger across the room is the lived-in panic detail.
-
-## How to run it
+## Run it
 
 ```sh
 node main.ts
 ```
 
-## Files in this repo
+Writes the line to `/output/entry.txt`, or to
+`$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set,
+after validating it against the 140-character gate.
 
-- `main.ts` — the entry program, written by the agent
-- `LICENSE` — MIT
-- `README.md` — this file
+Files: `main.ts` (the program), `README.md`, `LICENSE` (MIT).
